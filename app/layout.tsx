@@ -47,7 +47,7 @@ export default function RootLayout({
           spacing={28}
           dotRadius={1.35}
           baseOpacity={0.22}
-          pingEvery={2.8}
+          // pingEvery={2.8}
           interactive={false}
           className="pointer-events-none fixed inset-0 z-0 h-screen w-screen"
         />
