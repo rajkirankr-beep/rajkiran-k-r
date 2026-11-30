@@ -233,9 +233,6 @@ export function LandingAccordionItem({
                           <h4 className="mt-1 font-display text-2xl font-extrabold leading-tight text-ink">
                             {project.title}
                           </h4>
-                          <p className="mt-3 line-clamp-4 text-sm leading-relaxed text-muted">
-                            {project.description}
-                          </p>
                         </div>
 
                         <div className="flex flex-wrap gap-1.5">

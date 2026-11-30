@@ -124,12 +124,12 @@ export const projects: Project[] = [
   },
   {
     index: "04",
-    title: "Wordlead",
+    title: "recapify",
     year: "2026",
     description:
-      "Client-side HTML5/JavaScript word puzzle game powered by a 13,000-word dictionary and a wildcard-bucket BFS hint solver, deployed on Cloudflare Pages.",
-    stack: ["JavaScript", "HTML5", "BFS Algorithm", "Cloudflare Pages"],
-    href: "https://github.com/rajkirankr-beep",
+      "Turn your top Spotify artists and tracks into a shareable thermal receipt. Built with Next.js, Tailwind CSS & Spotify PKCE OAuth.",
+    stack: ["Next.js", "TypeScript", "Tailwind CSS", "Spotify API"],
+    href: "https://github.com/rajkirankr-beep/recapify",
     size: "md",
   },
 ];
