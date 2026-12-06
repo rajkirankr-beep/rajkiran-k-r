@@ -30,7 +30,7 @@ const RETURN_HOME_AFTER_MS = 0;
  * JELLY CONTROL (developer-set): 0 = very soft and wobbly, 1 = rigid.
  * Try 0.1 (super jelly), 0.3 (default), 0.6 (firm), 1 (solid).
  */
-const JELLY_HARDNESS = 0.3;
+const JELLY_HARDNESS = 0;
 
 /* ══ PHYSICS CONSTANTS ═══════════════════════════════════════════════ */
 const SIDE_MARGIN_FRAC = 0.03;      // left/right margin as fraction of canvas width
